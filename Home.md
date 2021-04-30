@@ -1,10 +1,12 @@
 Welcome to the Oak Tree Soft project
 
-# Goal
+# About
+
+## Goal
 
 The goal of the Oak Tree Soft project is to provide a functioning example of well structured project that consists of a managed Kubernetes cluster, some cluster utilities, some backend services, and a user interface.  The intent of the project is to focus on the development lifecycle and deployment of these components, rather than the usefulness of those services.
 
-# Development Philosophy
+## Development Philosophy
 
 Everythingº is configured/provision through code.
 Everything can be run locally on a supported workstation.
